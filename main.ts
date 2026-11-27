@@ -18,4 +18,4 @@ const destination = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(destination, { recursive: true });
 copyFileSync(picture, join(destination, "entry.png"));
 
-// Closing note: the image speaks for itself; this script only delivers it.
+// Closing note: entry.png holds the whole story for 27 November; this script only delivers it, byte for byte.
